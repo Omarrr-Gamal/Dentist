@@ -1,0 +1,387 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --primary: #0f6fb2;
+    --primary-light: #aabecf;
+    --accent: #18b0c8;
+    --bg: #f5f7fb;
+    --text: #222;
+    --muted: #777;
+    --card-bg: #ffffff;
+    --danger: #e63946;
+}
+
+
+/* nav */
+
+.navbar {
+    width: 100%;
+    height: 50px;
+    background-color: #3EAEB1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 50px;
+    margin-top: 10px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 50px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px;
+    border-radius: 50px;
+}
+
+.nav-links a:hover {
+    background-color: var(--primary-light);
+    color: var(--primary);
+}
+
+.nav-links a.active {
+    background-color: var(--primary);
+    color: #ffffff;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+}
+
+.menu-toggle:hover {
+    transform: scale(1.1);
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    position: fixed;
+    left: -260px;
+    top: 65px;
+    width: 240px;
+    height: 100vh;
+    background-color: rgb(245, 245, 245);
+    padding: 11px;
+    border-radius: 0px 10px 10px 0;
+    transition: left 0.3s ease;
+    z-index: 999;
+    box-shadow: 6px 0 20px rgba(0, 0, 0, 0.25);
+}
+
+.sidebar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+}
+
+.sidebar ul li {
+    list-style: none;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+.sidebar a {
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    transition: all 0.3s ease, transform 0.3s ease;
+}
+
+.sidebar h1 {
+    color: black;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.sidebar-item:hover {
+    background-color: rgba(128, 128, 128, 0.525);
+    border-radius: 10px;
+    transform: scale(1.1);
+}
+
+.sidebar-item {
+    padding: 5px;
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+}
+
+
+/* main */
+main {
+    margin: 100px 0px 10px 0px;
+}
+
+/* content */
+
+.about {
+    max-width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: var(--card-bg);
+    border-radius: 16px;
+    padding: 50px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.29);
+}
+
+img {
+    width: 300px;
+    height: 700px;
+    border-radius: 50px;
+}
+
+.information h1 {
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.information h3 {
+    font-size: 15px;
+    color: var(--muted);
+    margin-bottom: 10px;
+}
+
+.information .cards {
+    display: flex;
+    gap: 50px;
+    margin-top: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.29);
+}
+
+.card h1 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.card ul {
+    list-style: circle;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-left: 18px;
+}
+
+.card ul li {
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+/*RESPONSIVE*/
+
+@media (max-width:1023px) {
+    .nav-links {
+        display: none;
+    }
+
+    .logo {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .logo h1 {
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: 1px;
+    }
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        left: 20px;
+    }
+}
+
+
+/* ===== labtop / SMALL SCREENS ====== */
+@media (max-width: 1140px) {
+    main {
+        margin: 100px 0px 10px 0px;
+    }
+
+    .about {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px;
+    }
+
+    .about img {
+        width: 220px;
+        height: 500px;
+    }
+
+    .information h1 {
+        font-size: 20px;
+    }
+
+    .information h3 {
+        font-size: 13px;
+    }
+
+    .information .cards {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .card h1 {
+        font-size: 17px;
+    }
+}
+
+/* =====  MOBILE / EXTRA SMALL SCREENS ====== */
+@media (max-width: 768px) {
+    main {
+        margin: 100px 0px 10px 0px;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .about img {
+        width: 180px;
+        height: 400px;
+    }
+
+    .information h1 {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .information h3 {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .information .cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .card h1 {
+        font-size: 16px;
+    }
+
+    .card ul {
+        font-size: 0.8rem;
+        margin-left: 15px;
+    }
+}
+
+/* ===== VERY SMALL / PHONES ====== */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 0 15px;
+        height: 45px;
+    }
+
+    .menu-toggle {
+        font-size: 22px;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .logo h1 {
+        font-size: 15px;
+    }
+
+    .about img {
+        width: 150px;
+        height: 350px;
+        border-radius: 30px;
+    }
+
+    .information h1 {
+        font-size: 16px;
+    }
+
+    .information h3 {
+        font-size: 11px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .card h1 {
+        font-size: 15px;
+    }
+
+    .card ul {
+        font-size: 0.75rem;
+        margin-left: 12px;
+    }
+}

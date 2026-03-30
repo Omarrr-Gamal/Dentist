@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="./../../images/Image3 Nov 28, 2025, 12_43_19 PM.png">
+    <title>Dentify Clinic</title>
+</head>
+
+<body>
+
+    <header>
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <div class="logo">
+                <img src="./../../images/Image3 Nov 28, 2025, 12_43_19 PM.png" alt="logo">
+                <h1>Dentify Clinic</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="./../../index.html">Home</a></li>
+                <li><a href="./../Services/Services.html">Services</a></li>
+                <li><a href="./../About/About.html">About doctor</a></li>
+                <li><a href="./../Booking/Booking.html" class="active">Booking</a></li>
+                <li><a href="./../Before -After/Before -After.html">Before / After</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </nav>
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+            <h1>Dentify Clinic</h1>
+            <ul>
+                <hr>
+                <li class="sidebar-item">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="./../../index.html">Home</a>
+                </li>
+                <li class="sidebar-item">
+                    <i class="fa-solid fa-tooth"></i>
+                    <a href="./../Services/Services.html">Services</a>
+                </li>
+                <li class="sidebar-item">
+                    <i class="fa-solid fa-user"></i>
+                    <a href="./../About/About.html">About doctor</a>
+                </li>
+                <li class="sidebar-item">
+                    <i class="fa-solid fa-ticket"></i>
+                    <a href="./../Booking/Booking.html">Booking</a>
+                </li>
+                <li class="sidebar-item">
+                    <i class="fa-solid fa-rotate"></i>
+                    <a href="./../Before -After/Before -After.html">Before / After</a>
+                </li>
+                <hr>
+                <li class="sidebar-item">
+                    <i class="fa-solid fa-handshake-angle"></i>
+                    <a>Help & feedback</a>
+                </li>
+            </ul>
+        </aside>
+    </header>
+
+    <main>
+        <section class="container">
+
+            <div class="header-section">
+                <h1>Book now</h1>
+                <p>Fill in the following information and we will contact you to confirm the appointment.</p>
+            </div>
+
+            <div class="form">
+                <form>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Your Name" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Mobile Number</label>
+                        <input type="tel" id="phone" placeholder="Mobile Number" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Type of service required</label>
+                        <select id="service">
+                            <option>Choose the service</option>
+                            <option>General consultation</option>
+                            <option>Teeth Whitening</option>
+                            <option>Hollywood Smile</option>
+                            <option>orthodontics</option>
+                            <option>Dental Implants</option>
+                            <option>Root Canal Treatment</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">The right date for you</label>
+                        <input type="date" id="date" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Notes</label>
+                        <textarea id="message" placeholder="note...."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-booking">submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="./../../script.js"></script>
+</body>
+
+</html>
